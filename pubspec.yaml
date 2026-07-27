@@ -1,0 +1,39 @@
+name: campus_gig
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_database: ^12.4.3
+  firebase_auth: ^6.5.3
+  firebase_core: ^4.11.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1 # এখানে প্যাকেজটি পারফেক্টলি এলাইন করা হয়েছে
+
+# ল্যান্সার আইকন জেনারেট করার সঠিক স্পেসিং ফরম্যাট
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/app_logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # স্প্ল্যাশ স্ক্রিনের জন্য এসেট ইমেজ পাথ
+  assets:
+    - assets/app_logo.png
